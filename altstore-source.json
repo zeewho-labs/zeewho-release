@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.2",
+          "buildVersion": "4",
+          "date": "2026-12-06T14:51:02Z",
+          "localizedDescription": "feat(zeeho): 补齐 zeeho_protocol_go 剩余云端功能并重构首页、车辆设置与防盗安全页",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.2/ZEEWHO-0.0.2.ipa",
+          "size": 66030150,
+          "minOSVersion": "16.0",
+          "sha256": "d0015b37fca22f4517bf27c01c106a8aad0e4b9e5a17f60e5d36b89caac07c28"
+        },
+        {
           "version": "0.0.1",
           "buildVersion": "3",
           "date": "2026-12-06T05:41:16Z",

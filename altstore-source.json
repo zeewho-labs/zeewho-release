@@ -1,0 +1,83 @@
+{
+  "name": "ZEEWHO 官方源",
+  "subtitle": "极核电动两轮车独立车机投屏与遥测客户端",
+  "description": "提供 ZEEWHO（极核电动两轮车独立车机投屏与遥测客户端）的正式发布与更新。支持车机仪表投屏、多主题引擎、自定义布局与多品牌蓝牙 BMS 电池监测。",
+  "iconURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/icon.png",
+  "website": "https://github.com/zeewho-labs/zeewho-release",
+  "sourceURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/altstore-source.json",
+  "tintColor": "#0A84FF",
+  "featuredApps": [
+    "com.zeewho.labs.app"
+  ],
+  "apps": [
+    {
+      "name": "ZEEWHO",
+      "bundleIdentifier": "com.zeewho.labs.app",
+      "developerName": "zeewho-labs",
+      "subtitle": "极核车机投屏仪表、主题引擎与蓝牙 BMS 监测",
+      "localizedDescription": "面向 ZEEHO / 极核电动两轮车的 iOS 独立车机投屏与遥测客户端。\n\n主要功能：\n- 首页车辆展台、实时电量续航、前后胎压与一键车机投屏\n- 内置多套仪表主题、自定义布局工坊与外部 JS 脚本主题引擎\n- 支持主题订阅源与本地/网络主题包导入\n- 支持 Ant、JBD、JK、Daly 等主流蓝牙 BMS 实时监测与骑行记录\n- 桌面车况小组件与充电实时活动\n\n侧载说明：\n使用免费个人 Apple ID 通过 AltStore / SideStore 安装时，受系统限制需移除扩展插件，且自动加入热点与 Wi-Fi SSID 读取权限不可用，请手动连接车机热点。付费开发者证书或 TrollStore 用户可获得完整功能。",
+      "iconURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/01-home-cockpit.png",
+          "width": 1600,
+          "height": 1630
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/02-hud-themes.png",
+          "width": 1600,
+          "height": 1057
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/04-theme-gallery.png",
+          "width": 1600,
+          "height": 1801
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/03-theme-import.png",
+          "width": 1600,
+          "height": 1016
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/05-bms-rides.png",
+          "width": 1600,
+          "height": 1475
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/assets/screenshots/06-widgets.png",
+          "width": 1600,
+          "height": 884
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "3",
+          "date": "2026-12-06T05:41:16Z",
+          "localizedDescription": "ZEEWHO v0.0.1 首个自动构建发布版本",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.1/ZEEWHO-0.0.1.ipa",
+          "size": 65676430,
+          "minOSVersion": "16.0",
+          "sha256": "af0f977db457cac63dce3bce0c1fd38d37dfd1c35636fc7669cd397357cb82e7"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.networking.HotspotConfiguration",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "连接车辆蓝牙透传模块与 ANT 电池 BMS，读取车况、电量、电压、电流等信息用于码表显示。",
+          "NSCameraUsageDescription": "扫描车辆投屏二维码连接车机。",
+          "NSLocalNetworkUsageDescription": "发现并连接局域网内的车机 EasyConn 投屏服务。",
+          "NSLocationWhenInUseUsageDescription": "用于校验当前是否已连接到二维码指定的车辆 Wi-Fi，并为码表提供实时 GPS 速度。",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "投屏码表需要在锁屏和后台持续读取 GPS 速度，请允许始终使用定位。"
+        }
+      }
+    }
+  ],
+  "news": []
+}

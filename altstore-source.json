@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.3",
+          "buildVersion": "5",
+          "date": "2026-12-07T00:12:02Z",
+          "localizedDescription": "fix(theme): 解耦主题列表缩略图与顶部预览场景并拆分渲染状态",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.3/ZEEWHO-0.0.3.ipa",
+          "size": 66178610,
+          "minOSVersion": "16.0",
+          "sha256": "955e097d73439dafc46ca0eb2b2c6549b35d5c64c3a044f282b1c28028302920"
+        },
+        {
           "version": "0.0.2",
           "buildVersion": "4",
           "date": "2026-12-06T14:51:02Z",

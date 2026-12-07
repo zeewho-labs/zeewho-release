@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.4",
+          "buildVersion": "6",
+          "date": "2026-12-07T07:33:01Z",
+          "localizedDescription": "feat(theme): add EasyConnLayout JS framework and 1024x600 Zeeho full-screen baseline (#2)",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.4/ZEEWHO-0.0.4.ipa",
+          "size": 66190656,
+          "minOSVersion": "16.0",
+          "sha256": "ada50ef98b16739bde2398f12339907bffba52bfaca4ccf7e989d6d69acc0b4e"
+        },
+        {
           "version": "0.0.3",
           "buildVersion": "5",
           "date": "2026-12-07T00:12:02Z",

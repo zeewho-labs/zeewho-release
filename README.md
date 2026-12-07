@@ -17,6 +17,8 @@
     &nbsp;&middot;&nbsp;
     <a href="#安装与订阅"><strong>AltStore 源订阅</strong></a>
     &nbsp;&middot;&nbsp;
+    <a href="docs/SELF_SIGN_GUIDE.md"><strong>全能签自签教程</strong></a>
+    &nbsp;&middot;&nbsp;
     <a href="#界面预览"><strong>界面预览</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="https://github.com/zeewho-labs/themes"><strong>官方主题仓</strong></a>
@@ -54,6 +56,13 @@ https://raw.githubusercontent.com/zeewho-labs/zeewho-release/main/altstore-sourc
 | **TrollStore（巨魔）** | `ZEEWHO-x.y.z.tipa` | 推荐，直接安装，包含全部扩展与完整系统权限 |
 | **AltStore / SideStore / 自签工具** | `ZEEWHO-x.y.z.ipa` | 未签名 IPA，适用于各类签名工具或个人/企业开发者证书 |
 | **完整性校验** | `ZEEWHO-x.y.z.sha256.txt` | 对应版本 `.ipa` 与 `.tipa` 的 SHA-256 校验值 |
+
+### 方式三：全能签 + 淘宝个人证书自签（无巨魔 / 免电脑小白推荐）
+
+没有 TrollStore（巨魔）环境、也不想每 7 天用电脑给免费 Apple ID 续签，可以使用手机端 **全能签** 配合淘宝购买的个人 P12 证书在手机上自助签名安装，详见保姆级图文步骤与避坑指南：
+
+- [小白自签安装教程（全能签 + 淘宝个人证书）](docs/SELF_SIGN_GUIDE.md)
+- 视频实操参考：[B 站检索「全能签 淘宝证书 IPA 签名教程」](https://search.bilibili.com/all?keyword=%E5%85%A8%E8%83%BD%E7%AD%BE+%E6%B7%98%E5%AE%9D%E8%AF%81%E4%B9%A6+IPA%E7%AD%BE%E5%90%8D%E6%95%99%E7%A8%8B)
 
 > [!NOTE]
 > 使用**免费个人 Apple ID** 通过 AltStore / SideStore 侧载时，受 iOS 系统限制需移除扩展插件（小组件、分享扩展与录屏投屏扩展不可用），且自动加入热点与读取 Wi-Fi SSID 权限无法签名，请手动连接车机 Wi-Fi 热点。使用**付费开发者证书**或 **TrollStore** 可获得全部功能。

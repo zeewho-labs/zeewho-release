@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.5",
+          "buildVersion": "8",
+          "date": "2026-12-07T09:10:27Z",
+          "localizedDescription": "fix(theme): 修复订阅源双列卡片横向溢出与 SHA-256 缓存错位校验失败",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.5/ZEEWHO-0.0.5.ipa",
+          "size": 66396624,
+          "minOSVersion": "16.0",
+          "sha256": "93b82752ef6e613543f3cfe40aaf9d173342a55e872c0357216348a24a593a3e"
+        },
+        {
           "version": "0.0.4",
           "buildVersion": "7",
           "date": "2026-12-07T08:17:02Z",

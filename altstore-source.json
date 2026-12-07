@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.4",
+          "buildVersion": "7",
+          "date": "2026-12-07T08:17:02Z",
+          "localizedDescription": "merge: 合并 origin/main (PR #2 布局框架与 1024x600 基准) 并统一迁移至 ZeewhoLayout",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.4/ZEEWHO-0.0.4.ipa",
+          "size": 66387366,
+          "minOSVersion": "16.0",
+          "sha256": "26c9c14449d9568bed65217fc3d5aca5dfc52e3641ef77b5387ff7be3d66fa35"
+        },
+        {
           "version": "0.0.3",
           "buildVersion": "5",
           "date": "2026-12-07T00:12:02Z",
@@ -92,7 +102,7 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "连接车辆蓝牙透传模块与 ANT 电池 BMS，读取车况、电量、电压、电流等信息用于码表显示。",
           "NSCameraUsageDescription": "扫描车辆投屏二维码连接车机。",
-          "NSLocalNetworkUsageDescription": "发现并连接局域网内的车机 EasyConn 投屏服务。",
+          "NSLocalNetworkUsageDescription": "发现并连接局域网内的车机投屏服务。",
           "NSLocationWhenInUseUsageDescription": "用于校验当前是否已连接到二维码指定的车辆 Wi-Fi，并为码表提供实时 GPS 速度。",
           "NSLocationAlwaysAndWhenInUseUsageDescription": "投屏码表需要在锁屏和后台持续读取 GPS 速度，请允许始终使用定位。"
         }

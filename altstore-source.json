@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-08T13:20:27Z",
+          "localizedDescription": "### 核心修复与性能优化\n\n#### 1. 投屏画面不更新全链路修复（对齐原版）\n- 修复 iOS/Android 锁屏与后台硬编回收卡死，支持自动切软编保活与解锁恢复硬编\n- 修复 iOS 屏幕镜像、CarPlay 转码保活与关键帧触发，补齐 Android 重复开播与单调 PTS/IDR 判定\n- 修复录屏模式 HUD 后台空转，支持广播恢复自动切回屏幕投屏\n\n#### 2. 投屏与 H.264 编码流水线提速\n- 静态全 IDR 画面 3 帧稳定后命中缓存，零重绘零编码直发\n- 渲染与原生编码双阶段流水线解耦，H.264 帧通道改用裸 BinaryCodec 零拷贝传输\n- iOS 单遍 vImage 色彩转换、Android NV12/NV21 整行批量写入、SPS 改写缓存与单次封包拷贝\n\n#### 3. JS 主题引擎与地图性能优化\n- 高德地图/导航截图改用 JPEG 压缩并字节指纹去重，去掉重复截图泵，刷新上限提至 6 FPS\n- 自绘路线图零切片拷贝与矩阵/Paint 复用\n- iOS JSC / Android WebView 复用 packed 录制器与 settings/screen 缓存，Dart 侧增加指令流解码缓存与 Shader LRU 复用\n\n### 安装包说明\n- `ZEEWHO-0.0.7.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.7.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.7-android.apk`：Android 安装包\n- `ZEEWHO-0.0.7.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.7/ZEEWHO-0.0.7.ipa",
+          "size": 71667203,
+          "minOSVersion": "16.0",
+          "sha256": "51685211855df45ef6990b418130afa9503c5393c1b6a9f0534b7111f8d2a170"
+        },
+        {
           "version": "0.0.5",
           "buildVersion": "8",
           "date": "2026-12-07T09:10:27Z",

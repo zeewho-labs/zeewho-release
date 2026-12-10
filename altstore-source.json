@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.9",
+          "buildVersion": "9",
+          "date": "2026-12-10T07:25:05Z",
+          "localizedDescription": "### 更新内容\n\n- chore(release): bump version to 0.0.9+9\n- feat(rides): 将骑行回放曲线与操控整合进地图磨砂黑浮层并优化配色\n- feat(rides): 重构骑行记录与回放页性能、可读性及地图磨砂黑功率浮层\n- feat(navigation): 支持全页面 zeewho:// 路由跳转并新增 iOS 模拟器热更新截图脚本\n- feat(navigation): 导航时在灵动岛与锁屏展示实时引导信息\n- feat(ui): 精简首页更多菜单并优化更新说明布局、AltStore 入口及 Markdown 渲染\n\n### 安装包说明\n- `ZEEWHO-0.0.9.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.9.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.9-android.apk`：Android 安装包\n- `ZEEWHO-0.0.9.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.9/ZEEWHO-0.0.9.ipa",
+          "size": 72161878,
+          "minOSVersion": "16.0",
+          "sha256": "3cee1e4d95cb7185b0e8f69b1a03c27420a6ac2d1e37f84581abec12b78dad9c"
+        },
+        {
           "version": "0.0.8",
           "buildVersion": "8",
           "date": "2026-12-09T14:54:07Z",

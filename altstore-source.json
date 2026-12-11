@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.10",
+          "buildVersion": "10",
+          "date": "2026-12-11T03:32:38Z",
+          "localizedDescription": "### 更新内容\n\n- chore(release): bump version to 0.0.10+10\n- feat(theme): 统一骑行模式标准键、修复 drawImage 锚点并新增预览上下滑切档手势\n- feat(account): 精简极核账号页并新增积分手动同步与 Debug Token 自动登录\n- feat(navigation): 新增地图凭据导入弹窗与聊天文本/剪贴板智能识别引导\n- feat(carplay): 车机 Wi-Fi 配对与自动入网时联动同步 CarPlay 热点凭证与信道记忆\n- fix(cloud): 优化 4G 开关锁即时反馈与后台校验，避免关锁慢上报误报并提升开关 UI 响应\n- feat(update): 每次启动与回前台静默检查更新，同会话内只提示一次\n\n### 安装包说明\n- `ZEEWHO-0.0.10.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.10.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.10-android.apk`：Android 安装包\n- `ZEEWHO-0.0.10.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.10/ZEEWHO-0.0.10.ipa",
+          "size": 72209454,
+          "minOSVersion": "16.0",
+          "sha256": "ea5d0a058b9f527ab623984a600e70676175783e9a0701d5d902f1854836bad3"
+        },
+        {
           "version": "0.0.9",
           "buildVersion": "9",
           "date": "2026-12-10T07:25:05Z",

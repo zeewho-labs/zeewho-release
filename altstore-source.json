@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-11T14:43:31Z",
+          "localizedDescription": "### 更新内容\n\n- chore(release): bump version to 0.0.11+11\n- feat(projection): 支持双端后台自动投屏、Android 保活、百倍省电优化与鸿蒙测速修复\n- feat(rides): 新增首页下拉骑行六维分析幕帘与云端驾驶事件汇总\n- refactor(update): 按 UI 规范移除更新弹窗右上角关闭按钮并精简头部布局\n- fix(theme): 修复导入主题参数未注入本地存储导致重启丢失的问题\n- feat(navigation): 新增高德 Key 首页修改入口并重构双态编辑抽屉\n- docs(ui): 新增双端 UI 设计规范与项目协作指南\n- feat(update): 重构双端更新弹窗与并发断点续传，支持 TrollStore 本地分享并穿透系统诊断红点\n- fix(rides): 仅在连接 OBD/BMS 且车辆开机非 P 档时记录本地骑行，避免空载定位耗电\n\n### 安装包说明\n- `ZEEWHO-0.0.11.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.11.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.11-android.apk`：Android 安装包\n- `ZEEWHO-0.0.11.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.11/ZEEWHO-0.0.11.ipa",
+          "size": 72557536,
+          "minOSVersion": "16.0",
+          "sha256": "774aa74802fc599cbd4c7571fb6e4393fdb4f68bc20b08a26eec9748cf248a64"
+        },
+        {
           "version": "0.0.10",
           "buildVersion": "10",
           "date": "2026-12-11T03:32:38Z",

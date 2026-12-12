@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-12T05:37:56Z",
+          "localizedDescription": "### 更新内容\n\n- 修复电池参数绑定测试在 CI 环境下偶发 I/O 时序超时问题\n- 升级版本号至 0.0.13+13\n- 新增控制器连接前访问密码弹窗及鉴权失败自动提示\n- 优化雁鑫、凌博、远驱、安沛等全品牌控制器握手鉴权与保活重连机制\n- 修复多蓝牙通道并发冲突、iOS 后台重连误断及控制器断连问题\n\n### 安装包说明\n- `ZEEWHO-0.0.13.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.13.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.13-android.apk`：Android 安装包\n- `ZEEWHO-0.0.13.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.13/ZEEWHO-0.0.13.ipa",
+          "size": 74098931,
+          "minOSVersion": "16.0",
+          "sha256": "457e745dc0026979c682207bcf36c5935d8932b47666c65659d6abd081b4ba9c"
+        },
+        {
           "version": "0.0.12",
           "buildVersion": "12",
           "date": "2026-12-12T02:00:27Z",

@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.15",
+          "buildVersion": "15",
+          "date": "2026-12-12T08:21:28Z",
+          "localizedDescription": "### 更新内容\n\n- 升级版本号至 0.0.15+15\n- 新增多硬件遥测字段数据源选择（功率、电流、电压、电量、车速等 9 项），支持仪表与骑行记录实时生效及离线自动回落\n\n### 安装包说明\n- `ZEEWHO-0.0.15.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.15.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.15-android.apk`：Android 安装包\n- `ZEEWHO-0.0.15.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.15/ZEEWHO-0.0.15.ipa",
+          "size": 74145344,
+          "minOSVersion": "16.0",
+          "sha256": "b4f8048f7523bcebc6e51671b5fac21a3f5924a467e321fd8bfc58eb6d8878f7"
+        },
+        {
           "version": "0.0.14",
           "buildVersion": "14",
           "date": "2026-12-12T06:59:09Z",

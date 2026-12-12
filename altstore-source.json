@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.16",
+          "buildVersion": "16",
+          "date": "2026-12-12T09:36:25Z",
+          "localizedDescription": "### 更新内容\n\n- 升级版本号至 0.0.16+16\n- 精简极核账号页顶部账号卡片，去除冗余登录状态与重复电量文案\n- 新增安卓投屏端口占用一键跳转强行停止引导，返回后自动重启投屏服务\n\n### 安装包说明\n- `ZEEWHO-0.0.16.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.16.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.16-android.apk`：Android 安装包\n- `ZEEWHO-0.0.16.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.16/ZEEWHO-0.0.16.ipa",
+          "size": 74148207,
+          "minOSVersion": "16.0",
+          "sha256": "f0436c2ee5a8d56343841c6f194d03d15b10f86282d69811047f7be7fe84fba7"
+        },
+        {
           "version": "0.0.15",
           "buildVersion": "15",
           "date": "2026-12-12T08:21:28Z",

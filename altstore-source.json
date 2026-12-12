@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.14",
+          "buildVersion": "14",
+          "date": "2026-12-12T06:59:09Z",
+          "localizedDescription": "### 更新内容\n\n- 升级版本号至 0.0.14+14\n- 新增 OBD、控制器、保护板连接日志抽屉，支持错误自动弹出与一键复制脱敏日志\n- 修复 iOS 蓝牙 16 位与 128 位 UUID 查找失配、补齐 FFE4/FFE9 双服务通道并收紧雁鑫心跳周期\n\n### 安装包说明\n- `ZEEWHO-0.0.14.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.14.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.14-android.apk`：Android 安装包\n- `ZEEWHO-0.0.14.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.14/ZEEWHO-0.0.14.ipa",
+          "size": 74126639,
+          "minOSVersion": "16.0",
+          "sha256": "315455ccc7583682d7d3c52029bdb7b92eb9d83c139a775edd5875246ab8edb1"
+        },
+        {
           "version": "0.0.13",
           "buildVersion": "13",
           "date": "2026-12-12T05:37:56Z",

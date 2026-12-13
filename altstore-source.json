@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.18",
+          "buildVersion": "18",
+          "date": "2026-12-13T16:08:16Z",
+          "localizedDescription": "### 更新内容\n\n- 升级全链路 120fps 零延迟投屏管线，开放 90/120fps 高帧率档位与单飞行零积压帧调度\n- 重构全部 18 款内置仪表主题、经典码表、自定义仪表与外部导入 JS 脚本主题渲染引擎，静态底盘预录制缓存与排版着色器零分配复用\n- 升级 iOS VideoToolbox 原生缓冲池零 B 帧实时硬编与 Android 持久纹理直传及低端芯片高帧率硬编防崩自愈兜底\n- 全链路投屏与 MiniDash 套接字启用无延迟直发、慢网最新关键帧覆盖及本地 120Hz 独立重绘隔离\n- 优化 MiniDash 远程实时流零拷贝解析、120Hz 触控响应与局域网自动探测\n- 支持骑行记录与统计字段独立选择数据源，新增通用字段选源抽屉与首次引导提示\n\n### 安装包说明\n- `ZEEWHO-0.0.18.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.18.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.18-android.apk`：Android 安装包\n- `ZEEWHO-0.0.18.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.18/ZEEWHO-0.0.18.ipa",
+          "size": 75314453,
+          "minOSVersion": "16.0",
+          "sha256": "2b8017e118018a7afdc56925b211422b984fdd82a90a2dd25beee62cd97cbba9"
+        },
+        {
           "version": "0.0.17",
           "buildVersion": "17",
           "date": "2026-12-13T05:03:08Z",

@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.17",
+          "buildVersion": "17",
+          "date": "2026-12-13T05:03:08Z",
+          "localizedDescription": "### 更新内容\n\n- 升级版本号至 0.0.17+17\n- 隐藏导航设置中的摩托车授权入口，保留后台自动同步\n- 精简导航设置为纯中性色原生分组列表，参数与操作统一收进二级抽屉\n- 支持 MiniDash 实时流网络恢复后逐级自动升帧与防抖退避\n- 整理更新 UI_SPEC 与 CLAUDE 设计规范并消除旧规则冲突\n- 统一极核账号、车辆数据、投屏、CarPlay 与主题详情页的平铺分组及单主 CTA 规范\n- 重构更多功能、外观配置与导航设置，统一车辆数据图标并区分地图凭据状态\n- 移除 Key 与固件 OTA 并将系统诊断重构为 iOS 分组设置页\n- 新增 IosSettings 分组组件并统一无底色图标与 44pt 按钮热区\n- 新增 MiniDash 车机远程控制、设置与管理模块\n- 优化骑行回放 1x 原速推进与详情图表交互\n- 优化骑行分析跳转对应月份记录并升级昼夜双配色科技粒子特效\n- 新增高精度自学习智能续航预估引擎、导航到达电量预测与续航预估抽屉\n- 精简极核账号与车辆档案展示，优化系统权限分组并修正胎压状态\n- 修复换档后骑行模式残留及控制器与 OBD 档位数据混用，补充联动回归测试\n\n### 安装包说明\n- `ZEEWHO-0.0.17.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.17.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.17-android.apk`：Android 安装包\n- `ZEEWHO-0.0.17.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.17/ZEEWHO-0.0.17.ipa",
+          "size": 74292691,
+          "minOSVersion": "16.0",
+          "sha256": "f5564eb30f4761010eab1ab34c67c2fcb4183d780ea54bfdb2680b29cdcc8602"
+        },
+        {
           "version": "0.0.16",
           "buildVersion": "16",
           "date": "2026-12-12T09:36:25Z",

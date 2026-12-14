@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-14T13:47:20Z",
+          "localizedDescription": "### 更新内容\n\n- 修复桌面小组件显示「未登录」问题：主 App 与小组件/扩展改为运行时动态解析 App Group（依次识别 `ALTAppGroups`、`embedded.mobileprovision`、当前包名与默认组），兼容 AltStore、SideStore、TrollStore 与各类自签重签环境。\n- 增加共享 Keychain 降级通道与本地缓存兜底，即使签名缺失 App Group 权限，小组件也能读取共享凭证自拉车况并展示。\n- 发布 IPA 内嵌 App Group entitlements 与 `ALTAppGroups`，确保重签工具保留小组件与扩展所需权限。\n- 修复冷启动恢复本地缓存时未立即同步小组件的问题，并补充小组件同步失败诊断日志。\n- 新增 GitHub 代理节点管理（支持切换模式、测速切节点与自定义代理）以及软件更新强制更新 / 最低支持版本策略。\n\n### 安装包说明\n- `ZEEWHO-0.0.20.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.20.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.20-android.apk`：Android 安装包\n- `ZEEWHO-0.0.20.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.20/ZEEWHO-0.0.20.ipa",
+          "size": 76170737,
+          "minOSVersion": "16.0",
+          "sha256": "632fa187a71e0dfdc93f6e87b0aa7e1ec16f32a58b9f8e8c6dfc4087aa705ed2"
+        },
+        {
           "version": "0.0.19",
           "buildVersion": "19",
           "date": "2026-12-14T11:06:39Z",

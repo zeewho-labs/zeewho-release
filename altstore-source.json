@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.19",
+          "buildVersion": "19",
+          "date": "2026-12-14T11:06:39Z",
+          "localizedDescription": "### 更新内容\n\n- 骑行回放新增图片预览和 CSV 导出，保留 GPX 轨迹导出。分享长图支持模糊地图、隐藏起终点；CSV 和 GPX 仍可包含定位坐标。\n- 分享长图加入驱动与回收功率曲线、峰值和均载功率、五档功率区间分布及能耗统计，有采样数据时自动展示。\n- 投屏支持扫描车机直连码和从历史记录重新连接，优化热点连接与连接日志查看。\n- 整合投屏设置，支持单独设置锁屏帧率上限，优化后台投屏与低电量策略。\n- 支持蓝石控制器只读蓝牙遥测与原生车速直通，优化车辆数据页滚动流畅度和首页车辆展示。\n\n### 安装包说明\n- `ZEEWHO-0.0.19.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.19.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.19-android.apk`：Android 安装包\n- `ZEEWHO-0.0.19.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.19/ZEEWHO-0.0.19.ipa",
+          "size": 75400373,
+          "minOSVersion": "16.0",
+          "sha256": "2619c3513814068290d9d9a1cccaec8cdaff082cbed92a7071446986f38379bc"
+        },
+        {
           "version": "0.0.18",
           "buildVersion": "18",
           "date": "2026-12-13T16:08:16Z",

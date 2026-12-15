@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.21",
+          "buildVersion": "21",
+          "date": "2026-12-15T13:36:22Z",
+          "localizedDescription": "### 更新内容\n\n- 优化 iOS 后台与锁屏 CPU 光栅化流水线（直写缓冲、位图缓存、多核并发与电量变化即时重绘）\n- 优化投屏渲染编码流水线与帧率延迟探测，解除锁屏软编 24 帧限制\n- 修复离车过远断联后投屏与蓝牙无法自动重连问题\n- iOS 端支持配置高德 Web 服务 Key 与动态导航通道切换\n\n### 安装包说明\n- `ZEEWHO-0.0.21.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.21.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.21-android.apk`：Android 安装包\n- `ZEEWHO-0.0.21.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.21/ZEEWHO-0.0.21.ipa",
+          "size": 76368639,
+          "minOSVersion": "16.0",
+          "sha256": "1083bc085b3644179d0019002c0fca4aab51cab3e4974f06d880b4bb9084b5c4"
+        },
+        {
           "version": "0.0.20",
           "buildVersion": "20",
           "date": "2026-12-14T13:47:20Z",

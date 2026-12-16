@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.23",
+          "buildVersion": "23",
+          "date": "2026-12-16T11:29:19Z",
+          "localizedDescription": "### 更新内容\n\n- 新增硬件联动规则引擎：支持车辆与 IMU 传感器自定义布尔表达式规则、持续时长与冷却控制\n- 新增主题色边缘爆闪效果：支持跟随当前仪表主题色或自定义颜色，首次触发边缘爆闪含语音彩蛋\n- 新增独立可复用 Webhook 管理：支持多规则绑定、失败摘要与实时位置模板变量，并内置碰撞监控联动\n- 新增硬件联动配置导入导出：支持 SKILL 规范说明、文本 JSON 与二维码分享导入\n- 修复锁屏投屏画面模糊，并在投屏中点击预览时增加卡顿确认提示\n- 网络异常提示改为原生弹窗，并在设置页新增外观模式切换\n- 支持点击通知直达对应页面，精简账号与设置页布局\n\n### 安装包说明\n\n- `ZEEWHO-0.0.23.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.23.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.23-android.apk`：Android 安装包\n- `ZEEWHO-0.0.23.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.23/ZEEWHO-0.0.23.ipa",
+          "size": 76660797,
+          "minOSVersion": "16.0",
+          "sha256": "f1dcfb3c570e8d39e7432526374940863719bc3d5865962c3dfa6c17f1afc705"
+        },
+        {
           "version": "0.0.22",
           "buildVersion": "22",
           "date": "2026-12-16T04:16:58Z",

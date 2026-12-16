@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.22",
+          "buildVersion": "22",
+          "date": "2026-12-16T04:16:58Z",
+          "localizedDescription": "### 更新内容\n\n- 优化 Android 后台与锁屏投屏帧率（高优先级后台 Wi-Fi 锁、零拷贝编码通道、rawUnmodified 回读与锁屏自适应缩放）\n- 新增 Android 后台保活检测与引导（去掉系统前缀、修复降级跳应用信息与原生引导提示）\n- 修复 Android 解锁回前台后锁屏态粘滞导致探测浮条停滞问题\n- 将车辆限速开关移至车辆设置并支持取消限速\n- 取消启动、回前台及云端同步时的自动加入车机 Wi-Fi 弹窗\n\n### 安装包说明\n- `ZEEWHO-0.0.22.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.22.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.22-android.apk`：Android 安装包\n- `ZEEWHO-0.0.22.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.22/ZEEWHO-0.0.22.ipa",
+          "size": 76381314,
+          "minOSVersion": "16.0",
+          "sha256": "ec1bd1843e04012542831d9b7a01131dbd04936a43e7490fdecf085776b54f3b"
+        },
+        {
           "version": "0.0.21",
           "buildVersion": "21",
           "date": "2026-12-15T13:36:22Z",

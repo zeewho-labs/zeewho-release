@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.24",
+          "buildVersion": "24",
+          "date": "2026-12-17T06:22:13Z",
+          "localizedDescription": "### 更新内容\n\n- 新增仪表「消息通知」功能：支持 Android 通知监听、iOS 越狱插件（支持 Rootless / RootHide）与蓝牙尾插双模接入，支持来电常驻、隐私模式、应用白名单左滑删除与点击发送测试通知\n- 新增「通知气泡」自定义与换肤：支持拖拽调节显示位置、自定义背景/文字颜色与透明度、纯色/图片皮肤切换、自定义图片导入、跟随主题专属气泡以及在线气泡订阅实时预览与一键应用\n- 新增离线赞助授权：无需联网扫码即可按功能范围解锁赞助专享权益\n- 优化硬件联动体验：支持阈值持续爆闪直至恢复、iOS 快捷指令动作、侧翻压弯检测与全量硬件遥测透传至仪表主题，支持局域网 OBD 模拟遥测与倒车挡解析\n\n### 安装包说明\n\n- `ZEEWHO-0.0.24.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.24.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.24-android.apk`：Android 安装包\n- `ZEEWHO-0.0.24.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.24/ZEEWHO-0.0.24.ipa",
+          "size": 77298502,
+          "minOSVersion": "16.0",
+          "sha256": "0186fe20b646604d8f7700e961190520f621ed3b0a861c6dc1e146a23d0420df"
+        },
+        {
           "version": "0.0.23",
           "buildVersion": "23",
           "date": "2026-12-16T11:29:19Z",

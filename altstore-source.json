@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.25",
+          "buildVersion": "25",
+          "date": "2026-12-17T10:34:51Z",
+          "localizedDescription": "### 更新内容\n\n- 新增仪表「速度数字电量填充」：支持按剩余电量水平分割着色、低电量自动切换橙/红警示色，并同步接入 iOS 原生主题通道与 JS 主题数据\n- 修复 iOS 通知越狱插件 0.0.4 内存释放崩溃问题，新增应用内插件新版检测与红点更新提示\n- 优化日志查看体验：升级为高性能只读日志视图（ReadOnlyLogView），大日志量滚动更流畅\n- 优化帧率监测浮窗：支持自由拖拽、贴边隐藏与直接关闭\n- 优化主题商店与通知气泡订阅：每次进入自动静默刷新订阅源，白名单列表支持左滑点击删除与中性色按钮规范\n\n### 安装包说明\n\n- `ZEEWHO-0.0.25.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.25.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.25-android.apk`：Android 安装包\n- `ZEEWHO-0.0.25.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.25/ZEEWHO-0.0.25.ipa",
+          "size": 77349475,
+          "minOSVersion": "16.0",
+          "sha256": "ac930a7aa0d35443b9933f010fc5b5823fc92da8be68d08fb511421ea7d44ab2"
+        },
+        {
           "version": "0.0.24",
           "buildVersion": "24",
           "date": "2026-12-17T06:22:13Z",

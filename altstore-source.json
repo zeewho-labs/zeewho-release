@@ -53,6 +53,16 @@
       ],
       "versions": [
         {
+          "version": "0.0.26",
+          "buildVersion": "26",
+          "date": "2026-12-17T13:45:05Z",
+          "localizedDescription": "### 更新内容\n\n- 修复 iOS 锁屏与后台纯 CPU 投屏路径下边缘爆闪和仪表消息通知横幅不显示的问题，补齐 CoreGraphics 原生叠加渲染（支持点 9 图换肤、应用图标与静态底图缓存隔离）\n- 优化仪表主题预览与实际运行状态栏电量显示：统一接入手机实时电量与充电状态，同步修复 JS 主题速度数字电量填充与预览强调色解析\n- 优化电池记录页交互与信息展示：默认跟随当前选中车辆绑定的保护板，标题栏直接显示设备名并在多车/多电池场景提供下拉切换（支持按单块电池确认清空）\n- 电池记录页顶部新增电池规格概览卡（展示三元锂/磷酸铁锂等体系、串数、容量 Ah、标称电压、额定能量与健康度/循环），精简下方历史记录行并统一顶栏中性色按钮\n\n### 安装包说明\n\n- `ZEEWHO-0.0.26.tipa`：iOS TrollStore（巨魔）直装\n- `ZEEWHO-0.0.26.ipa`：iOS AltStore / SideStore / 自签证书安装\n- `ZEEWHO-0.0.26-android.apk`：Android 安装包\n- `ZEEWHO-0.0.26.sha256.txt`：SHA-256 校验文件",
+          "downloadURL": "https://github.com/zeewho-labs/zeewho-release/releases/download/v0.0.26/ZEEWHO-0.0.26.ipa",
+          "size": 77386741,
+          "minOSVersion": "16.0",
+          "sha256": "c3cfd53c7bd251a0460fc97bfe479018643ec6f77e4c82d762fa70c04b11a40e"
+        },
+        {
           "version": "0.0.25",
           "buildVersion": "25",
           "date": "2026-12-17T10:34:51Z",
